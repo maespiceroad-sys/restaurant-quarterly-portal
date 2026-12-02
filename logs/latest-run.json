@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generatedAt": "2026-11-27T07:58:27.958Z",
-    "startedAt": "2026-11-27T07:57:47.584Z",
+    "generatedAt": "2026-12-02T21:16:56.822Z",
+    "startedAt": "2026-12-02T21:16:17.107Z",
     "companyCount": 50,
     "freshCompanyCount": 50,
     "cachedCompanyCount": 0,
@@ -12,7 +12,7 @@
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
-    "nextScheduledCheckAt": "2026-12-02T07:58:27.958Z",
+    "nextScheduledCheckAt": "2026-12-07T21:16:56.822Z",
     "maxReportsPerCompany": 4
   },
   "notification": {

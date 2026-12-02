@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-27T07:58:27.958Z",
+  "updatedAt": "2026-12-02T21:16:56.822Z",
   "knownReportIds": [
     "7550-20260807-140120260805510591",
     "7550-20260512-140120260512525178",
@@ -248,7 +248,7 @@
     "3067-20261113-140120261113578101",
     "3053-20261113-140120261113578838"
   ],
-  "lastSuccessfulCollectionAt": "2026-11-27T07:58:27.958Z",
+  "lastSuccessfulCollectionAt": "2026-12-02T21:16:56.822Z",
   "pendingNotificationReports": [],
   "companies": [
     {
@@ -265,7 +265,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:48.742Z",
+      "fetchedAt": "2026-12-02T21:16:18.094Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(255 70% 60%)",
@@ -334,7 +334,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:49.883Z",
+      "fetchedAt": "2026-12-02T21:16:19.157Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(114 70% 60%)",
@@ -402,7 +402,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:50.892Z",
+      "fetchedAt": "2026-12-02T21:16:20.060Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(71 70% 60%)",
@@ -469,7 +469,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:51.444Z",
+      "fetchedAt": "2026-12-02T21:16:20.632Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(92 70% 60%)",
@@ -535,7 +535,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:52.290Z",
+      "fetchedAt": "2026-12-02T21:16:21.534Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(11 70% 60%)",
@@ -602,7 +602,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:53.417Z",
+      "fetchedAt": "2026-12-02T21:16:22.616Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(91 70% 60%)",
@@ -669,7 +669,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:53.987Z",
+      "fetchedAt": "2026-12-02T21:16:23.220Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(25 70% 60%)",
@@ -737,7 +737,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:55.124Z",
+      "fetchedAt": "2026-12-02T21:16:24.309Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(59 70% 60%)",
@@ -803,7 +803,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:55.700Z",
+      "fetchedAt": "2026-12-02T21:16:24.827Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(219 70% 60%)",
@@ -869,7 +869,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:57.186Z",
+      "fetchedAt": "2026-12-02T21:16:26.215Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
@@ -936,7 +936,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:58.457Z",
+      "fetchedAt": "2026-12-02T21:16:27.049Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(65 70% 60%)",
@@ -1002,7 +1002,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:57:59.574Z",
+      "fetchedAt": "2026-12-02T21:16:28.224Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(241 70% 60%)",
@@ -1069,7 +1069,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:00.464Z",
+      "fetchedAt": "2026-12-02T21:16:29.116Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(149 70% 60%)",
@@ -1137,7 +1137,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:01.296Z",
+      "fetchedAt": "2026-12-02T21:16:29.930Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(103 70% 60%)",
@@ -1203,7 +1203,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:01.882Z",
+      "fetchedAt": "2026-12-02T21:16:30.808Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(251 70% 60%)",
@@ -1270,7 +1270,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:02.401Z",
+      "fetchedAt": "2026-12-02T21:16:31.333Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(225 70% 60%)",
@@ -1336,7 +1336,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:02.911Z",
+      "fetchedAt": "2026-12-02T21:16:31.864Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(185 70% 60%)",
@@ -1403,7 +1403,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:03.461Z",
+      "fetchedAt": "2026-12-02T21:16:32.442Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(137 70% 60%)",
@@ -1470,7 +1470,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:04.007Z",
+      "fetchedAt": "2026-12-02T21:16:32.976Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -1536,7 +1536,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:05.096Z",
+      "fetchedAt": "2026-12-02T21:16:34.189Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(14 70% 60%)",
@@ -1604,7 +1604,7 @@
       "comparison": "業態が近い",
       "comparisonNote": "東南アジア料理・都市型レストランの比較",
       "referenceUrl": "https://www.global-dining.com/",
-      "fetchedAt": "2026-11-27T07:58:05.759Z",
+      "fetchedAt": "2026-12-02T21:16:34.808Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -1672,7 +1672,7 @@
       "comparison": "業態が近い",
       "comparisonNote": "タイ料理ブランドの比較。決算はホームセンターを含む連結全体",
       "referenceUrl": "https://www.arclands.co.jp/ja/ir.html",
-      "fetchedAt": "2026-11-27T07:58:07.097Z",
+      "fetchedAt": "2026-12-02T21:16:35.894Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(240 70% 60%)",
@@ -1740,7 +1740,7 @@
       "comparison": "業態が近い",
       "comparisonNote": "アジア料理・商業施設出店・多業態運営の比較",
       "referenceUrl": "https://shop.create-restaurants.co.jp/cr2589/news/667/",
-      "fetchedAt": "2026-11-27T07:58:07.876Z",
+      "fetchedAt": "2026-12-02T21:16:36.689Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(74 70% 60%)",
@@ -1809,7 +1809,7 @@
       "comparison": "運営比較",
       "comparisonNote": "海外料理ブランド・多業態レストラン運営の比較",
       "referenceUrl": "https://www.wdi.co.jp/contact",
-      "fetchedAt": "2026-11-27T07:58:08.440Z",
+      "fetchedAt": "2026-12-02T21:16:37.217Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -1877,7 +1877,7 @@
       "comparison": "参考比較",
       "comparisonNote": "ティーヌン運営業態の参考比較。独立した直接競合として扱わない",
       "referenceUrl": "https://gourmet-kineya.co.jp/index.php/brands/menu/37",
-      "fetchedAt": "2026-11-27T07:58:09.355Z",
+      "fetchedAt": "2026-12-02T21:16:38.003Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(184 70% 60%)",
@@ -1943,7 +1943,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:09.939Z",
+      "fetchedAt": "2026-12-02T21:16:38.567Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -2010,7 +2010,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:10.495Z",
+      "fetchedAt": "2026-12-02T21:16:39.095Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(180 70% 60%)",
@@ -2077,7 +2077,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:11.322Z",
+      "fetchedAt": "2026-12-02T21:16:39.901Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(208 70% 60%)",
@@ -2145,7 +2145,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:11.878Z",
+      "fetchedAt": "2026-12-02T21:16:40.448Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(207 70% 60%)",
@@ -2212,7 +2212,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:12.764Z",
+      "fetchedAt": "2026-12-02T21:16:41.259Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(206 70% 60%)",
@@ -2279,7 +2279,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:13.286Z",
+      "fetchedAt": "2026-12-02T21:16:41.803Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(18 70% 60%)",
@@ -2346,7 +2346,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:14.666Z",
+      "fetchedAt": "2026-12-02T21:16:42.885Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(104 70% 60%)",
@@ -2413,7 +2413,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:15.249Z",
+      "fetchedAt": "2026-12-02T21:16:43.479Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(186 70% 60%)",
@@ -2480,7 +2480,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:16.078Z",
+      "fetchedAt": "2026-12-02T21:16:44.295Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(81 70% 60%)",
@@ -2547,7 +2547,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:17.113Z",
+      "fetchedAt": "2026-12-02T21:16:45.442Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -2613,7 +2613,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:17.641Z",
+      "fetchedAt": "2026-12-02T21:16:46.182Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(162 70% 60%)",
@@ -2681,7 +2681,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:18.180Z",
+      "fetchedAt": "2026-12-02T21:16:46.739Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(235 70% 60%)",
@@ -2748,7 +2748,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:18.822Z",
+      "fetchedAt": "2026-12-02T21:16:47.306Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(168 70% 60%)",
@@ -2815,7 +2815,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:19.365Z",
+      "fetchedAt": "2026-12-02T21:16:47.851Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(178 70% 60%)",
@@ -2882,7 +2882,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:20.199Z",
+      "fetchedAt": "2026-12-02T21:16:48.830Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -2949,7 +2949,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:20.839Z",
+      "fetchedAt": "2026-12-02T21:16:49.465Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(177 70% 60%)",
@@ -3016,7 +3016,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:21.382Z",
+      "fetchedAt": "2026-12-02T21:16:50.155Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(254 70% 60%)",
@@ -3082,7 +3082,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:22.207Z",
+      "fetchedAt": "2026-12-02T21:16:50.965Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(87 70% 60%)",
@@ -3148,7 +3148,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:23.039Z",
+      "fetchedAt": "2026-12-02T21:16:51.844Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(4 70% 60%)",
@@ -3216,7 +3216,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:23.598Z",
+      "fetchedAt": "2026-12-02T21:16:52.409Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(21 70% 60%)",
@@ -3283,7 +3283,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:24.998Z",
+      "fetchedAt": "2026-12-02T21:16:53.801Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(252 70% 60%)",
@@ -3349,7 +3349,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:25.803Z",
+      "fetchedAt": "2026-12-02T21:16:54.645Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(44 70% 60%)",
@@ -3415,7 +3415,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:26.349Z",
+      "fetchedAt": "2026-12-02T21:16:55.189Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(23 70% 60%)",
@@ -3482,7 +3482,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:27.163Z",
+      "fetchedAt": "2026-12-02T21:16:56.016Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
@@ -3549,7 +3549,7 @@
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-11-27T07:58:27.678Z",
+      "fetchedAt": "2026-12-02T21:16:56.554Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(45 70% 60%)",
