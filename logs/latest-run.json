@@ -1,24 +1,69 @@
 {
   "summary": {
-    "generatedAt": "2026-12-07T07:43:27.423Z",
-    "startedAt": "2026-12-07T07:42:42.604Z",
+    "generatedAt": "2026-12-12T14:34:44.723Z",
+    "startedAt": "2026-12-12T14:33:58.969Z",
     "companyCount": 50,
     "freshCompanyCount": 50,
     "cachedCompanyCount": 0,
     "configuredCompanyCount": 50,
     "totalReportCount": 200,
-    "newReportCount": 0,
+    "newReportCount": 5,
     "errorCount": 0,
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
-    "nextScheduledCheckAt": "2026-12-12T07:43:27.423Z",
+    "nextScheduledCheckAt": "2026-12-17T14:34:44.723Z",
     "maxReportsPerCompany": 4
   },
   "notification": {
-    "sent": false,
-    "reason": "not requested"
+    "sent": true,
+    "accepted": [
+      "maespiceroad@gmail.com"
+    ],
+    "rejected": [],
+    "messageId": "<002dc081-69ae-370d-a5f5-6f463714cd46@gmail.com>"
   },
   "errors": [],
-  "newReports": []
+  "newReports": [
+    {
+      "id": "2695-20261210-140120261209594109",
+      "companyCode": "2695",
+      "companyName": "くら寿司",
+      "disclosureDate": "2026-12-10",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594109.pdf"
+    },
+    {
+      "id": "3193-20261211-140120261211595012",
+      "companyCode": "3193",
+      "companyName": "エターナルホスピタリティグループ",
+      "disclosureDate": "2026-12-11",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595012.pdf"
+    },
+    {
+      "id": "3399-20261211-140120261211595195",
+      "companyCode": "3399",
+      "companyName": "丸千代山岡家",
+      "disclosureDate": "2026-12-11",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595195.pdf"
+    },
+    {
+      "id": "7674-20261211-140120261211595000",
+      "companyCode": "7674",
+      "companyName": "NATTY SWANKYホールディングス",
+      "disclosureDate": "2026-12-11",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595000.pdf"
+    },
+    {
+      "id": "7682-20261210-140120261209594139",
+      "companyCode": "7682",
+      "companyName": "浜木綿",
+      "disclosureDate": "2026-12-10",
+      "title": "2027年７月期第１四半期決算短信〔日本基準〕(非連結)",
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594139.pdf"
+    }
+  ]
 }

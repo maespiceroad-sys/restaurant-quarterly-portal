@@ -1,21 +1,99 @@
 window.__REPORT_DATA__ = {
   "summary": {
-    "generatedAt": "2026-12-07T07:43:27.423Z",
-    "startedAt": "2026-12-07T07:42:42.604Z",
+    "generatedAt": "2026-12-12T14:34:44.723Z",
+    "startedAt": "2026-12-12T14:33:58.969Z",
     "companyCount": 50,
     "freshCompanyCount": 50,
     "cachedCompanyCount": 0,
     "configuredCompanyCount": 50,
     "totalReportCount": 200,
-    "newReportCount": 0,
+    "newReportCount": 5,
     "errorCount": 0,
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
-    "nextScheduledCheckAt": "2026-12-12T07:43:27.423Z",
+    "nextScheduledCheckAt": "2026-12-17T14:34:44.723Z",
     "maxReportsPerCompany": 4
   },
   "latestRows": [
+    {
+      "code": "3193",
+      "name": "エターナルホスピタリティグループ",
+      "market": "東証プライム",
+      "brands": [
+        "鳥貴族",
+        "TORIKI BURGER"
+      ],
+      "comparison": "全体比較",
+      "dataStatus": "fresh",
+      "latestDisclosureDate": "2026-12-11",
+      "latestReportTitle": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595012.pdf",
+      "latestLocalPdfPath": "assets/pdfs/3193/20261211_140120261211595012.pdf",
+      "preferredPdfUrl": "assets/pdfs/3193/20261211_140120261211595012.pdf"
+    },
+    {
+      "code": "3399",
+      "name": "丸千代山岡家",
+      "market": "東証スタンダード",
+      "brands": [
+        "ラーメン山岡家"
+      ],
+      "comparison": "全体比較",
+      "dataStatus": "fresh",
+      "latestDisclosureDate": "2026-12-11",
+      "latestReportTitle": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
+      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595195.pdf",
+      "latestLocalPdfPath": "assets/pdfs/3399/20261211_140120261211595195.pdf",
+      "preferredPdfUrl": "assets/pdfs/3399/20261211_140120261211595195.pdf"
+    },
+    {
+      "code": "7674",
+      "name": "NATTY SWANKYホールディングス",
+      "market": "東証グロース",
+      "brands": [
+        "肉汁餃子のダンダダン"
+      ],
+      "comparison": "全体比較",
+      "dataStatus": "fresh",
+      "latestDisclosureDate": "2026-12-11",
+      "latestReportTitle": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
+      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595000.pdf",
+      "latestLocalPdfPath": "assets/pdfs/7674/20261211_140120261211595000.pdf",
+      "preferredPdfUrl": "assets/pdfs/7674/20261211_140120261211595000.pdf"
+    },
+    {
+      "code": "2695",
+      "name": "くら寿司",
+      "market": "東証プライム",
+      "brands": [
+        "くら寿司"
+      ],
+      "comparison": "全体比較",
+      "dataStatus": "fresh",
+      "latestDisclosureDate": "2026-12-10",
+      "latestReportTitle": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594109.pdf",
+      "latestLocalPdfPath": "assets/pdfs/2695/20261210_140120261209594109.pdf",
+      "preferredPdfUrl": "assets/pdfs/2695/20261210_140120261209594109.pdf"
+    },
+    {
+      "code": "7682",
+      "name": "浜木綿",
+      "market": "東証スタンダード",
+      "brands": [
+        "浜木綿",
+        "四季亭",
+        "桃李蹊"
+      ],
+      "comparison": "全体比較",
+      "dataStatus": "fresh",
+      "latestDisclosureDate": "2026-12-10",
+      "latestReportTitle": "2027年７月期第１四半期決算短信〔日本基準〕(非連結)",
+      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594139.pdf",
+      "latestLocalPdfPath": "assets/pdfs/7682/20261210_140120261209594139.pdf",
+      "preferredPdfUrl": "assets/pdfs/7682/20261210_140120261209594139.pdf"
+    },
     {
       "code": "8179",
       "name": "ロイヤルホールディングス",
@@ -740,84 +818,6 @@ window.__REPORT_DATA__ = {
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260914/20260911535133.pdf",
       "latestLocalPdfPath": "assets/pdfs/9279/20260914_140120260911535133.pdf",
       "preferredPdfUrl": "assets/pdfs/9279/20260914_140120260911535133.pdf"
-    },
-    {
-      "code": "2695",
-      "name": "くら寿司",
-      "market": "東証プライム",
-      "brands": [
-        "くら寿司"
-      ],
-      "comparison": "全体比較",
-      "dataStatus": "fresh",
-      "latestDisclosureDate": "2026-09-11",
-      "latestReportTitle": "2026年10月期第3四半期決算短信〔日本基準〕（連結）",
-      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260911/20260910534371.pdf",
-      "latestLocalPdfPath": "assets/pdfs/2695/20260911_140120260910534371.pdf",
-      "preferredPdfUrl": "assets/pdfs/2695/20260911_140120260910534371.pdf"
-    },
-    {
-      "code": "3193",
-      "name": "エターナルホスピタリティグループ",
-      "market": "東証プライム",
-      "brands": [
-        "鳥貴族",
-        "TORIKI BURGER"
-      ],
-      "comparison": "全体比較",
-      "dataStatus": "fresh",
-      "latestDisclosureDate": "2026-09-11",
-      "latestReportTitle": "2026年７月期 決算短信〔日本基準〕（連結）",
-      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260911/20260911535131.pdf",
-      "latestLocalPdfPath": "assets/pdfs/3193/20260911_140120260911535131.pdf",
-      "preferredPdfUrl": "assets/pdfs/3193/20260911_140120260911535131.pdf"
-    },
-    {
-      "code": "3399",
-      "name": "丸千代山岡家",
-      "market": "東証スタンダード",
-      "brands": [
-        "ラーメン山岡家"
-      ],
-      "comparison": "全体比較",
-      "dataStatus": "fresh",
-      "latestDisclosureDate": "2026-09-11",
-      "latestReportTitle": "2027年１月期 第２四半期（中間期）決算短信〔日本基準〕（非連結）",
-      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260911/20260911534857.pdf",
-      "latestLocalPdfPath": "assets/pdfs/3399/20260911_140120260911534857.pdf",
-      "preferredPdfUrl": "assets/pdfs/3399/20260911_140120260911534857.pdf"
-    },
-    {
-      "code": "7674",
-      "name": "NATTY SWANKYホールディングス",
-      "market": "東証グロース",
-      "brands": [
-        "肉汁餃子のダンダダン"
-      ],
-      "comparison": "全体比較",
-      "dataStatus": "fresh",
-      "latestDisclosureDate": "2026-09-11",
-      "latestReportTitle": "2027年１月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260911/20260911534804.pdf",
-      "latestLocalPdfPath": "assets/pdfs/7674/20260911_140120260911534804.pdf",
-      "preferredPdfUrl": "assets/pdfs/7674/20260911_140120260911534804.pdf"
-    },
-    {
-      "code": "7682",
-      "name": "浜木綿",
-      "market": "東証スタンダード",
-      "brands": [
-        "浜木綿",
-        "四季亭",
-        "桃李蹊"
-      ],
-      "comparison": "全体比較",
-      "dataStatus": "fresh",
-      "latestDisclosureDate": "2026-09-10",
-      "latestReportTitle": "2026年７月期決算短信〔日本基準〕(非連結)",
-      "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260910/20260909533554.pdf",
-      "latestLocalPdfPath": "assets/pdfs/7682/20260910_140120260909533554.pdf",
-      "preferredPdfUrl": "assets/pdfs/7682/20260910_140120260909533554.pdf"
     }
   ],
   "companies": [
@@ -835,7 +835,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:43.573Z",
+      "fetchedAt": "2026-12-12T14:34:00.044Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(255 70% 60%)",
@@ -904,7 +904,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:44.985Z",
+      "fetchedAt": "2026-12-12T14:34:01.385Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(114 70% 60%)",
@@ -972,7 +972,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:45.943Z",
+      "fetchedAt": "2026-12-12T14:34:02.424Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(71 70% 60%)",
@@ -1039,7 +1039,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:46.556Z",
+      "fetchedAt": "2026-12-12T14:34:03.013Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(92 70% 60%)",
@@ -1105,7 +1105,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:47.492Z",
+      "fetchedAt": "2026-12-12T14:34:03.905Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(11 70% 60%)",
@@ -1172,7 +1172,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:48.794Z",
+      "fetchedAt": "2026-12-12T14:34:05.139Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(91 70% 60%)",
@@ -1239,7 +1239,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:49.452Z",
+      "fetchedAt": "2026-12-12T14:34:05.713Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(25 70% 60%)",
@@ -1307,7 +1307,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:50.681Z",
+      "fetchedAt": "2026-12-12T14:34:06.906Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(59 70% 60%)",
@@ -1373,15 +1373,26 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:51.284Z",
+      "fetchedAt": "2026-12-12T14:34:07.454Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(219 70% 60%)",
         "colorB": "hsl(254 70% 48%)"
       },
       "disclosurePageUrl": "https://finance.yahoo.co.jp/quote/2695.T/disclosure",
-      "latestDisclosureDate": "2026-09-11",
+      "latestDisclosureDate": "2026-12-10",
       "reports": [
+        {
+          "id": "2695-20261210-140120261209594109",
+          "docId": "140120261209594109",
+          "rawDate": "20261210",
+          "disclosureDate": "2026-12-10",
+          "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594109.pdf",
+          "detailUrl": "https://finance.yahoo.co.jp/quote/2695.T/disclosure",
+          "localPdfPath": "assets/pdfs/2695/20261210_140120261209594109.pdf",
+          "preferredPdfUrl": "assets/pdfs/2695/20261210_140120261209594109.pdf"
+        },
         {
           "id": "2695-20260911-140120260910534371",
           "docId": "140120260910534371",
@@ -1414,17 +1425,6 @@ window.__REPORT_DATA__ = {
           "detailUrl": "https://finance.yahoo.co.jp/quote/2695.T/disclosure",
           "localPdfPath": "assets/pdfs/2695/20260313_140120260312580647.pdf",
           "preferredPdfUrl": "assets/pdfs/2695/20260313_140120260312580647.pdf"
-        },
-        {
-          "id": "2695-20251210-140120251210517069",
-          "docId": "140120251210517069",
-          "rawDate": "20251210",
-          "disclosureDate": "2025-12-10",
-          "title": "2025年10月期決算短信〔日本基準〕（連結）",
-          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251210/20251210517069.pdf",
-          "detailUrl": "https://finance.yahoo.co.jp/quote/2695.T/disclosure",
-          "localPdfPath": "assets/pdfs/2695/20251210_140120251210517069.pdf",
-          "preferredPdfUrl": "assets/pdfs/2695/20251210_140120251210517069.pdf"
         }
       ]
     },
@@ -1439,7 +1439,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:52.921Z",
+      "fetchedAt": "2026-12-12T14:34:09.132Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
@@ -1506,7 +1506,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:53.866Z",
+      "fetchedAt": "2026-12-12T14:34:10.133Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(65 70% 60%)",
@@ -1572,7 +1572,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:55.135Z",
+      "fetchedAt": "2026-12-12T14:34:11.338Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(241 70% 60%)",
@@ -1639,7 +1639,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:56.142Z",
+      "fetchedAt": "2026-12-12T14:34:12.239Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(149 70% 60%)",
@@ -1707,7 +1707,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:57.068Z",
+      "fetchedAt": "2026-12-12T14:34:13.179Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(103 70% 60%)",
@@ -1773,7 +1773,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:57.992Z",
+      "fetchedAt": "2026-12-12T14:34:14.123Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(251 70% 60%)",
@@ -1840,7 +1840,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:58.606Z",
+      "fetchedAt": "2026-12-12T14:34:14.709Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(225 70% 60%)",
@@ -1906,7 +1906,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:59.192Z",
+      "fetchedAt": "2026-12-12T14:34:15.297Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(185 70% 60%)",
@@ -1973,7 +1973,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:42:59.838Z",
+      "fetchedAt": "2026-12-12T14:34:15.909Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(137 70% 60%)",
@@ -2040,7 +2040,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:00.437Z",
+      "fetchedAt": "2026-12-12T14:34:16.475Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -2106,7 +2106,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:01.817Z",
+      "fetchedAt": "2026-12-12T14:34:17.735Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(14 70% 60%)",
@@ -2174,7 +2174,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "東南アジア料理・都市型レストランの比較",
       "referenceUrl": "https://www.global-dining.com/",
-      "fetchedAt": "2026-12-07T07:43:02.409Z",
+      "fetchedAt": "2026-12-12T14:34:18.325Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -2242,7 +2242,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "タイ料理ブランドの比較。決算はホームセンターを含む連結全体",
       "referenceUrl": "https://www.arclands.co.jp/ja/ir.html",
-      "fetchedAt": "2026-12-07T07:43:03.711Z",
+      "fetchedAt": "2026-12-12T14:34:19.567Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(240 70% 60%)",
@@ -2310,7 +2310,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "アジア料理・商業施設出店・多業態運営の比較",
       "referenceUrl": "https://shop.create-restaurants.co.jp/cr2589/news/667/",
-      "fetchedAt": "2026-12-07T07:43:04.820Z",
+      "fetchedAt": "2026-12-12T14:34:20.503Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(74 70% 60%)",
@@ -2379,7 +2379,7 @@ window.__REPORT_DATA__ = {
       "comparison": "運営比較",
       "comparisonNote": "海外料理ブランド・多業態レストラン運営の比較",
       "referenceUrl": "https://www.wdi.co.jp/contact",
-      "fetchedAt": "2026-12-07T07:43:05.434Z",
+      "fetchedAt": "2026-12-12T14:34:21.119Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -2447,7 +2447,7 @@ window.__REPORT_DATA__ = {
       "comparison": "参考比較",
       "comparisonNote": "ティーヌン運営業態の参考比較。独立した直接競合として扱わない",
       "referenceUrl": "https://gourmet-kineya.co.jp/index.php/brands/menu/37",
-      "fetchedAt": "2026-12-07T07:43:06.480Z",
+      "fetchedAt": "2026-12-12T14:34:22.076Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(184 70% 60%)",
@@ -2513,7 +2513,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:07.100Z",
+      "fetchedAt": "2026-12-12T14:34:22.659Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -2580,7 +2580,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:07.688Z",
+      "fetchedAt": "2026-12-12T14:34:23.278Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(180 70% 60%)",
@@ -2647,7 +2647,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:08.738Z",
+      "fetchedAt": "2026-12-12T14:34:24.195Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(208 70% 60%)",
@@ -2715,7 +2715,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:09.345Z",
+      "fetchedAt": "2026-12-12T14:34:24.774Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(207 70% 60%)",
@@ -2782,7 +2782,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:10.197Z",
+      "fetchedAt": "2026-12-12T14:34:25.673Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(206 70% 60%)",
@@ -2849,7 +2849,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:10.774Z",
+      "fetchedAt": "2026-12-12T14:34:26.244Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(18 70% 60%)",
@@ -2916,15 +2916,26 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:12.244Z",
+      "fetchedAt": "2026-12-12T14:34:27.182Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(104 70% 60%)",
         "colorB": "hsl(139 70% 48%)"
       },
       "disclosurePageUrl": "https://finance.yahoo.co.jp/quote/3193.T/disclosure",
-      "latestDisclosureDate": "2026-09-11",
+      "latestDisclosureDate": "2026-12-11",
       "reports": [
+        {
+          "id": "3193-20261211-140120261211595012",
+          "docId": "140120261211595012",
+          "rawDate": "20261211",
+          "disclosureDate": "2026-12-11",
+          "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595012.pdf",
+          "detailUrl": "https://finance.yahoo.co.jp/quote/3193.T/disclosure",
+          "localPdfPath": "assets/pdfs/3193/20261211_140120261211595012.pdf",
+          "preferredPdfUrl": "assets/pdfs/3193/20261211_140120261211595012.pdf"
+        },
         {
           "id": "3193-20260911-140120260911535131",
           "docId": "140120260911535131",
@@ -2957,17 +2968,6 @@ window.__REPORT_DATA__ = {
           "detailUrl": "https://finance.yahoo.co.jp/quote/3193.T/disclosure",
           "localPdfPath": "assets/pdfs/3193/20260313_140120260204547727.pdf",
           "preferredPdfUrl": "assets/pdfs/3193/20260313_140120260204547727.pdf"
-        },
-        {
-          "id": "3193-20251205-140120251205515379",
-          "docId": "140120251205515379",
-          "rawDate": "20251205",
-          "disclosureDate": "2025-12-05",
-          "title": "2026年７月期 第１四半期決算短信〔日本基準〕（連結）",
-          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251205/20251205515379.pdf",
-          "detailUrl": "https://finance.yahoo.co.jp/quote/3193.T/disclosure",
-          "localPdfPath": "assets/pdfs/3193/20251205_140120251205515379.pdf",
-          "preferredPdfUrl": "assets/pdfs/3193/20251205_140120251205515379.pdf"
         }
       ]
     },
@@ -2983,7 +2983,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:12.852Z",
+      "fetchedAt": "2026-12-12T14:34:27.781Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(186 70% 60%)",
@@ -3050,7 +3050,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:13.964Z",
+      "fetchedAt": "2026-12-12T14:34:28.750Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(81 70% 60%)",
@@ -3117,7 +3117,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:15.240Z",
+      "fetchedAt": "2026-12-12T14:34:29.938Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -3183,7 +3183,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:15.820Z",
+      "fetchedAt": "2026-12-12T14:34:30.655Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(162 70% 60%)",
@@ -3251,7 +3251,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:16.443Z",
+      "fetchedAt": "2026-12-12T14:34:31.214Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(235 70% 60%)",
@@ -3318,7 +3318,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:17.035Z",
+      "fetchedAt": "2026-12-12T14:34:31.824Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(168 70% 60%)",
@@ -3385,7 +3385,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:17.646Z",
+      "fetchedAt": "2026-12-12T14:34:32.384Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(178 70% 60%)",
@@ -3452,7 +3452,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:18.624Z",
+      "fetchedAt": "2026-12-12T14:34:33.540Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -3519,7 +3519,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:19.188Z",
+      "fetchedAt": "2026-12-12T14:34:34.124Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(177 70% 60%)",
@@ -3586,7 +3586,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:19.794Z",
+      "fetchedAt": "2026-12-12T14:34:34.717Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(254 70% 60%)",
@@ -3652,15 +3652,26 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:20.644Z",
+      "fetchedAt": "2026-12-12T14:34:35.613Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(87 70% 60%)",
         "colorB": "hsl(122 70% 48%)"
       },
       "disclosurePageUrl": "https://finance.yahoo.co.jp/quote/3399.T/disclosure",
-      "latestDisclosureDate": "2026-09-11",
+      "latestDisclosureDate": "2026-12-11",
       "reports": [
+        {
+          "id": "3399-20261211-140120261211595195",
+          "docId": "140120261211595195",
+          "rawDate": "20261211",
+          "disclosureDate": "2026-12-11",
+          "title": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
+          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595195.pdf",
+          "detailUrl": "https://finance.yahoo.co.jp/quote/3399.T/disclosure",
+          "localPdfPath": "assets/pdfs/3399/20261211_140120261211595195.pdf",
+          "preferredPdfUrl": "assets/pdfs/3399/20261211_140120261211595195.pdf"
+        },
         {
           "id": "3399-20260911-140120260911534857",
           "docId": "140120260911534857",
@@ -3693,17 +3704,6 @@ window.__REPORT_DATA__ = {
           "detailUrl": "https://finance.yahoo.co.jp/quote/3399.T/disclosure",
           "localPdfPath": "assets/pdfs/3399/20260316_140120260316582511.pdf",
           "preferredPdfUrl": "assets/pdfs/3399/20260316_140120260316582511.pdf"
-        },
-        {
-          "id": "3399-20251212-140120251212518907",
-          "docId": "140120251212518907",
-          "rawDate": "20251212",
-          "disclosureDate": "2025-12-12",
-          "title": "2026年１月期第３四半期決算短信〔日本基準〕(非連結)",
-          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251212518907.pdf",
-          "detailUrl": "https://finance.yahoo.co.jp/quote/3399.T/disclosure",
-          "localPdfPath": "assets/pdfs/3399/20251212_140120251212518907.pdf",
-          "preferredPdfUrl": "assets/pdfs/3399/20251212_140120251212518907.pdf"
         }
       ]
     },
@@ -3718,15 +3718,26 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:21.571Z",
+      "fetchedAt": "2026-12-12T14:34:36.543Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(4 70% 60%)",
         "colorB": "hsl(39 70% 48%)"
       },
       "disclosurePageUrl": "https://finance.yahoo.co.jp/quote/7674.T/disclosure",
-      "latestDisclosureDate": "2026-09-11",
+      "latestDisclosureDate": "2026-12-11",
       "reports": [
+        {
+          "id": "7674-20261211-140120261211595000",
+          "docId": "140120261211595000",
+          "rawDate": "20261211",
+          "disclosureDate": "2026-12-11",
+          "title": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
+          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595000.pdf",
+          "detailUrl": "https://finance.yahoo.co.jp/quote/7674.T/disclosure",
+          "localPdfPath": "assets/pdfs/7674/20261211_140120261211595000.pdf",
+          "preferredPdfUrl": "assets/pdfs/7674/20261211_140120261211595000.pdf"
+        },
         {
           "id": "7674-20260911-140120260911534804",
           "docId": "140120260911534804",
@@ -3759,17 +3770,6 @@ window.__REPORT_DATA__ = {
           "detailUrl": "https://finance.yahoo.co.jp/quote/7674.T/disclosure",
           "localPdfPath": "assets/pdfs/7674/20260313_140120260313581209.pdf",
           "preferredPdfUrl": "assets/pdfs/7674/20260313_140120260313581209.pdf"
-        },
-        {
-          "id": "7674-20251212-140120251211517722",
-          "docId": "140120251211517722",
-          "rawDate": "20251212",
-          "disclosureDate": "2025-12-12",
-          "title": "2026年１月期第３四半期決算短信〔日本基準〕(連結)",
-          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251212/20251211517722.pdf",
-          "detailUrl": "https://finance.yahoo.co.jp/quote/7674.T/disclosure",
-          "localPdfPath": "assets/pdfs/7674/20251212_140120251211517722.pdf",
-          "preferredPdfUrl": "assets/pdfs/7674/20251212_140120251211517722.pdf"
         }
       ]
     },
@@ -3786,15 +3786,26 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:22.208Z",
+      "fetchedAt": "2026-12-12T14:34:37.140Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(21 70% 60%)",
         "colorB": "hsl(56 70% 48%)"
       },
       "disclosurePageUrl": "https://finance.yahoo.co.jp/quote/7682.T/disclosure",
-      "latestDisclosureDate": "2026-09-10",
+      "latestDisclosureDate": "2026-12-10",
       "reports": [
+        {
+          "id": "7682-20261210-140120261209594139",
+          "docId": "140120261209594139",
+          "rawDate": "20261210",
+          "disclosureDate": "2026-12-10",
+          "title": "2027年７月期第１四半期決算短信〔日本基準〕(非連結)",
+          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594139.pdf",
+          "detailUrl": "https://finance.yahoo.co.jp/quote/7682.T/disclosure",
+          "localPdfPath": "assets/pdfs/7682/20261210_140120261209594139.pdf",
+          "preferredPdfUrl": "assets/pdfs/7682/20261210_140120261209594139.pdf"
+        },
         {
           "id": "7682-20260910-140120260909533554",
           "docId": "140120260909533554",
@@ -3827,17 +3838,6 @@ window.__REPORT_DATA__ = {
           "detailUrl": "https://finance.yahoo.co.jp/quote/7682.T/disclosure",
           "localPdfPath": "assets/pdfs/7682/20260310_140120260309578568.pdf",
           "preferredPdfUrl": "assets/pdfs/7682/20260310_140120260309578568.pdf"
-        },
-        {
-          "id": "7682-20251210-140120251210517132",
-          "docId": "140120251210517132",
-          "rawDate": "20251210",
-          "disclosureDate": "2025-12-10",
-          "title": "2026年７月期第１四半期決算短信〔日本基準〕(非連結)",
-          "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20251210/20251210517132.pdf",
-          "detailUrl": "https://finance.yahoo.co.jp/quote/7682.T/disclosure",
-          "localPdfPath": "assets/pdfs/7682/20251210_140120251210517132.pdf",
-          "preferredPdfUrl": "assets/pdfs/7682/20251210_140120251210517132.pdf"
         }
       ]
     },
@@ -3853,7 +3853,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:23.967Z",
+      "fetchedAt": "2026-12-12T14:34:38.751Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(252 70% 60%)",
@@ -3919,7 +3919,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:24.998Z",
+      "fetchedAt": "2026-12-12T14:34:39.700Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(44 70% 60%)",
@@ -3985,7 +3985,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:25.553Z",
+      "fetchedAt": "2026-12-12T14:34:40.268Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(23 70% 60%)",
@@ -4052,7 +4052,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:26.509Z",
+      "fetchedAt": "2026-12-12T14:34:41.286Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
@@ -4119,7 +4119,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-07T07:43:27.155Z",
+      "fetchedAt": "2026-12-12T14:34:41.873Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(45 70% 60%)",
