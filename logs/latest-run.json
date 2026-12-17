@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generatedAt": "2026-12-12T14:34:44.723Z",
-    "startedAt": "2026-12-12T14:33:58.969Z",
+    "generatedAt": "2026-12-17T05:35:25.926Z",
+    "startedAt": "2026-12-17T05:32:51.016Z",
     "companyCount": 50,
-    "freshCompanyCount": 50,
-    "cachedCompanyCount": 0,
+    "freshCompanyCount": 33,
+    "cachedCompanyCount": 17,
     "configuredCompanyCount": 50,
     "totalReportCount": 200,
-    "newReportCount": 5,
-    "errorCount": 0,
+    "newReportCount": 1,
+    "errorCount": 17,
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
@@ -21,49 +21,103 @@
       "maespiceroad@gmail.com"
     ],
     "rejected": [],
-    "messageId": "<002dc081-69ae-370d-a5f5-6f463714cd46@gmail.com>"
+    "messageId": "<29c9026a-b43a-ca56-9db9-490eb1ccd875@gmail.com>"
   },
-  "errors": [],
+  "errors": [
+    {
+      "code": "7550",
+      "name": "ゼンショーホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "3197",
+      "name": "すかいらーくホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7616",
+      "name": "コロワイド",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "3397",
+      "name": "トリドールホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7581",
+      "name": "サイゼリヤ",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "9861",
+      "name": "吉野家ホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "3543",
+      "name": "コメダホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "3097",
+      "name": "物語コーポレーション",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "2695",
+      "name": "くら寿司",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "9936",
+      "name": "王将フードサービス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "3561",
+      "name": "力の源ホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7611",
+      "name": "ハイデイ日高",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "8163",
+      "name": "SRSホールディングス",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7522",
+      "name": "ワタミ",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7630",
+      "name": "壱番屋",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7412",
+      "name": "アトム",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    },
+    {
+      "code": "7421",
+      "name": "カッパ・クリエイト",
+      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
+    }
+  ],
   "newReports": [
     {
-      "id": "2695-20261210-140120261209594109",
-      "companyCode": "2695",
-      "companyName": "くら寿司",
-      "disclosureDate": "2026-12-10",
+      "id": "9279-20261215-140120261214595897",
+      "companyCode": "9279",
+      "companyName": "ギフトホールディングス",
+      "disclosureDate": "2026-12-15",
       "title": "2026年10月期 決算短信〔日本基準〕（連結）",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594109.pdf"
-    },
-    {
-      "id": "3193-20261211-140120261211595012",
-      "companyCode": "3193",
-      "companyName": "エターナルホスピタリティグループ",
-      "disclosureDate": "2026-12-11",
-      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595012.pdf"
-    },
-    {
-      "id": "3399-20261211-140120261211595195",
-      "companyCode": "3399",
-      "companyName": "丸千代山岡家",
-      "disclosureDate": "2026-12-11",
-      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595195.pdf"
-    },
-    {
-      "id": "7674-20261211-140120261211595000",
-      "companyCode": "7674",
-      "companyName": "NATTY SWANKYホールディングス",
-      "disclosureDate": "2026-12-11",
-      "title": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261211/20261211595000.pdf"
-    },
-    {
-      "id": "7682-20261210-140120261209594139",
-      "companyCode": "7682",
-      "companyName": "浜木綿",
-      "disclosureDate": "2026-12-10",
-      "title": "2027年７月期第１四半期決算短信〔日本基準〕(非連結)",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594139.pdf"
+      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261215/20261214595897.pdf"
     }
   ]
 }
