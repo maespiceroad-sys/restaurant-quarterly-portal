@@ -1,123 +1,24 @@
 {
   "summary": {
-    "generatedAt": "2026-12-17T05:35:25.926Z",
-    "startedAt": "2026-12-17T05:32:51.016Z",
+    "generatedAt": "2026-12-18T04:58:17.818Z",
+    "startedAt": "2026-12-18T04:57:32.157Z",
     "companyCount": 50,
-    "freshCompanyCount": 33,
-    "cachedCompanyCount": 17,
+    "freshCompanyCount": 50,
+    "cachedCompanyCount": 0,
     "configuredCompanyCount": 50,
     "totalReportCount": 200,
-    "newReportCount": 1,
-    "errorCount": 17,
+    "newReportCount": 0,
+    "errorCount": 0,
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
-    "nextScheduledCheckAt": "2026-12-17T14:34:44.723Z",
+    "nextScheduledCheckAt": "2026-12-23T04:58:17.818Z",
     "maxReportsPerCompany": 4
   },
   "notification": {
-    "sent": true,
-    "accepted": [
-      "maespiceroad@gmail.com"
-    ],
-    "rejected": [],
-    "messageId": "<29c9026a-b43a-ca56-9db9-490eb1ccd875@gmail.com>"
+    "sent": false,
+    "reason": "not requested"
   },
-  "errors": [
-    {
-      "code": "7550",
-      "name": "ゼンショーホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "3197",
-      "name": "すかいらーくホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7616",
-      "name": "コロワイド",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "3397",
-      "name": "トリドールホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7581",
-      "name": "サイゼリヤ",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "9861",
-      "name": "吉野家ホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "3543",
-      "name": "コメダホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "3097",
-      "name": "物語コーポレーション",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "2695",
-      "name": "くら寿司",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "9936",
-      "name": "王将フードサービス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "3561",
-      "name": "力の源ホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7611",
-      "name": "ハイデイ日高",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "8163",
-      "name": "SRSホールディングス",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7522",
-      "name": "ワタミ",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7630",
-      "name": "壱番屋",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7412",
-      "name": "アトム",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    },
-    {
-      "code": "7421",
-      "name": "カッパ・クリエイト",
-      "error": "Yahoo: 500 Internal Server Error; Kabutan: 405 Not Allowed"
-    }
-  ],
-  "newReports": [
-    {
-      "id": "9279-20261215-140120261214595897",
-      "companyCode": "9279",
-      "companyName": "ギフトホールディングス",
-      "disclosureDate": "2026-12-15",
-      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
-      "pdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261215/20261214595897.pdf"
-    }
-  ]
+  "errors": [],
+  "newReports": []
 }

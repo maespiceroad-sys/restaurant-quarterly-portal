@@ -1,18 +1,18 @@
 window.__REPORT_DATA__ = {
   "summary": {
-    "generatedAt": "2026-12-17T05:35:25.926Z",
-    "startedAt": "2026-12-17T05:32:51.016Z",
+    "generatedAt": "2026-12-18T04:58:17.818Z",
+    "startedAt": "2026-12-18T04:57:32.157Z",
     "companyCount": 50,
-    "freshCompanyCount": 33,
-    "cachedCompanyCount": 17,
+    "freshCompanyCount": 50,
+    "cachedCompanyCount": 0,
     "configuredCompanyCount": 50,
     "totalReportCount": 200,
-    "newReportCount": 1,
-    "errorCount": 17,
+    "newReportCount": 0,
+    "errorCount": 0,
     "source": "Yahoo!ファイナンス / TDnet（予備: 株探）",
     "publicSiteUrl": "https://maespiceroad-sys.github.io/restaurant-quarterly-portal/",
     "hostedPdfs": true,
-    "nextScheduledCheckAt": "2026-12-17T14:34:44.723Z",
+    "nextScheduledCheckAt": "2026-12-23T04:58:17.818Z",
     "maxReportsPerCompany": 4
   },
   "latestRows": [
@@ -86,7 +86,7 @@ window.__REPORT_DATA__ = {
         "くら寿司"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-12-10",
       "latestReportTitle": "2026年10月期 決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261210/20261209594109.pdf",
@@ -135,7 +135,7 @@ window.__REPORT_DATA__ = {
         "コナズ珈琲"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-13",
       "latestReportTitle": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261112576510.pdf",
@@ -152,7 +152,7 @@ window.__REPORT_DATA__ = {
         "ゆず庵"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-13",
       "latestReportTitle": "2027年６月期 第１四半期決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261113577839.pdf",
@@ -169,7 +169,7 @@ window.__REPORT_DATA__ = {
         "サブウェイ国内運営"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-13",
       "latestReportTitle": "2027年３月期 第２四半期決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261113580290.pdf",
@@ -266,7 +266,7 @@ window.__REPORT_DATA__ = {
         "ビッグボーイ"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-12",
       "latestReportTitle": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261111573522.pdf",
@@ -284,7 +284,7 @@ window.__REPORT_DATA__ = {
         "しゃぶ葉"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-12",
       "latestReportTitle": "2026年12月期 第3四半期決算短信〔ＩＦＲＳ〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261112574996.pdf",
@@ -300,7 +300,7 @@ window.__REPORT_DATA__ = {
         "名島亭"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-12",
       "latestReportTitle": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261111574416.pdf",
@@ -430,7 +430,7 @@ window.__REPORT_DATA__ = {
         "にぎり長次郎"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-09",
       "latestReportTitle": "令和9年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261109/20261106567342.pdf",
@@ -462,7 +462,7 @@ window.__REPORT_DATA__ = {
         "牛角"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-06",
       "latestReportTitle": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261106/20261106566958.pdf",
@@ -478,7 +478,7 @@ window.__REPORT_DATA__ = {
         "にぎりの徳兵衛"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-06",
       "latestReportTitle": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（非連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261106/20261105565889.pdf",
@@ -493,7 +493,7 @@ window.__REPORT_DATA__ = {
         "かっぱ寿司"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-11-06",
       "latestReportTitle": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261106/20261106567114.pdf",
@@ -556,7 +556,7 @@ window.__REPORT_DATA__ = {
         "餃子の王将"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-30",
       "latestReportTitle": "2027年3月期第2四半期（中間期）決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261030/20261019553137.pdf",
@@ -637,7 +637,7 @@ window.__REPORT_DATA__ = {
         "サイゼリヤ"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-14",
       "latestReportTitle": "2026年8月期 決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261014/20261012549130.pdf",
@@ -653,7 +653,7 @@ window.__REPORT_DATA__ = {
         "おかげ庵"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-14",
       "latestReportTitle": "2027年２月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261014/20261014550540.pdf",
@@ -766,7 +766,7 @@ window.__REPORT_DATA__ = {
         "はなまるうどん"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-08",
       "latestReportTitle": "2027年2月期第2四半期（中間期）決算短信〔日本基準〕(連結)",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261008/20261008547781.pdf",
@@ -781,7 +781,7 @@ window.__REPORT_DATA__ = {
         "CoCo壱番屋"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-05",
       "latestReportTitle": "2027年2月期 第2四半期（中間期）決算短信〔日本基準〕（連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261005/20261005545816.pdf",
@@ -812,7 +812,7 @@ window.__REPORT_DATA__ = {
         "日高屋"
       ],
       "comparison": "全体比較",
-      "dataStatus": "cached",
+      "dataStatus": "fresh",
       "latestDisclosureDate": "2026-10-02",
       "latestReportTitle": "2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（非連結）",
       "latestReportPdfUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261002/20261002545200.pdf",
@@ -835,8 +835,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:00.044Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:33.356Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(255 70% 60%)",
         "colorB": "hsl(290 70% 48%)"
@@ -904,8 +904,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:01.385Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:34.625Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(114 70% 60%)",
         "colorB": "hsl(149 70% 48%)"
@@ -972,8 +972,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:02.424Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:35.519Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(71 70% 60%)",
         "colorB": "hsl(106 70% 48%)"
@@ -1039,8 +1039,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:03.013Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:36.126Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(92 70% 60%)",
         "colorB": "hsl(127 70% 48%)"
@@ -1105,8 +1105,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:03.905Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:37.113Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(11 70% 60%)",
         "colorB": "hsl(46 70% 48%)"
@@ -1172,8 +1172,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:05.139Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:38.403Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(91 70% 60%)",
         "colorB": "hsl(126 70% 48%)"
@@ -1239,8 +1239,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:05.713Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:39.148Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(25 70% 60%)",
         "colorB": "hsl(60 70% 48%)"
@@ -1307,8 +1307,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:06.906Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:40.377Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(59 70% 60%)",
         "colorB": "hsl(94 70% 48%)"
@@ -1373,8 +1373,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:07.454Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:40.983Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(219 70% 60%)",
         "colorB": "hsl(254 70% 48%)"
@@ -1439,8 +1439,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:09.132Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:42.620Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
         "colorB": "hsl(107 70% 48%)"
@@ -1506,8 +1506,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:10.133Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:43.539Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(65 70% 60%)",
         "colorB": "hsl(100 70% 48%)"
@@ -1572,8 +1572,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:11.338Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:44.766Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(241 70% 60%)",
         "colorB": "hsl(276 70% 48%)"
@@ -1639,8 +1639,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:12.239Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:45.674Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(149 70% 60%)",
         "colorB": "hsl(184 70% 48%)"
@@ -1707,8 +1707,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:13.179Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:46.571Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(103 70% 60%)",
         "colorB": "hsl(138 70% 48%)"
@@ -1773,8 +1773,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:14.123Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:47.586Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(251 70% 60%)",
         "colorB": "hsl(286 70% 48%)"
@@ -1840,8 +1840,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:14.709Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:48.157Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(225 70% 60%)",
         "colorB": "hsl(260 70% 48%)"
@@ -1906,8 +1906,8 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-12T14:34:15.297Z",
-      "dataStatus": "cached",
+      "fetchedAt": "2026-12-18T04:57:48.789Z",
+      "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(185 70% 60%)",
         "colorB": "hsl(220 70% 48%)"
@@ -1973,7 +1973,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:34:56.654Z",
+      "fetchedAt": "2026-12-18T04:57:49.463Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(137 70% 60%)",
@@ -2040,7 +2040,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:34:57.392Z",
+      "fetchedAt": "2026-12-18T04:57:50.072Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -2106,7 +2106,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:34:58.769Z",
+      "fetchedAt": "2026-12-18T04:57:51.362Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(14 70% 60%)",
@@ -2174,7 +2174,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "東南アジア料理・都市型レストランの比較",
       "referenceUrl": "https://www.global-dining.com/",
-      "fetchedAt": "2026-12-17T05:34:59.383Z",
+      "fetchedAt": "2026-12-18T04:57:51.957Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(108 70% 60%)",
@@ -2242,7 +2242,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "タイ料理ブランドの比較。決算はホームセンターを含む連結全体",
       "referenceUrl": "https://www.arclands.co.jp/ja/ir.html",
-      "fetchedAt": "2026-12-17T05:35:00.634Z",
+      "fetchedAt": "2026-12-18T04:57:53.207Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(240 70% 60%)",
@@ -2310,7 +2310,7 @@ window.__REPORT_DATA__ = {
       "comparison": "業態が近い",
       "comparisonNote": "アジア料理・商業施設出店・多業態運営の比較",
       "referenceUrl": "https://shop.create-restaurants.co.jp/cr2589/news/667/",
-      "fetchedAt": "2026-12-17T05:35:01.745Z",
+      "fetchedAt": "2026-12-18T04:57:54.131Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(74 70% 60%)",
@@ -2379,7 +2379,7 @@ window.__REPORT_DATA__ = {
       "comparison": "運営比較",
       "comparisonNote": "海外料理ブランド・多業態レストラン運営の比較",
       "referenceUrl": "https://www.wdi.co.jp/contact",
-      "fetchedAt": "2026-12-17T05:35:02.356Z",
+      "fetchedAt": "2026-12-18T04:57:54.770Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -2447,7 +2447,7 @@ window.__REPORT_DATA__ = {
       "comparison": "参考比較",
       "comparisonNote": "ティーヌン運営業態の参考比較。独立した直接競合として扱わない",
       "referenceUrl": "https://gourmet-kineya.co.jp/index.php/brands/menu/37",
-      "fetchedAt": "2026-12-17T05:35:03.415Z",
+      "fetchedAt": "2026-12-18T04:57:55.679Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(184 70% 60%)",
@@ -2513,7 +2513,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:03.995Z",
+      "fetchedAt": "2026-12-18T04:57:56.283Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -2580,7 +2580,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:04.686Z",
+      "fetchedAt": "2026-12-18T04:57:56.865Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(180 70% 60%)",
@@ -2647,7 +2647,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:05.578Z",
+      "fetchedAt": "2026-12-18T04:57:57.674Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(208 70% 60%)",
@@ -2715,7 +2715,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:06.168Z",
+      "fetchedAt": "2026-12-18T04:57:58.889Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(207 70% 60%)",
@@ -2782,7 +2782,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:07.485Z",
+      "fetchedAt": "2026-12-18T04:58:00.049Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(206 70% 60%)",
@@ -2849,7 +2849,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:08.056Z",
+      "fetchedAt": "2026-12-18T04:58:00.640Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(18 70% 60%)",
@@ -2916,7 +2916,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:09.028Z",
+      "fetchedAt": "2026-12-18T04:58:01.513Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(104 70% 60%)",
@@ -2983,7 +2983,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:09.628Z",
+      "fetchedAt": "2026-12-18T04:58:02.082Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(186 70% 60%)",
@@ -3050,7 +3050,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:10.594Z",
+      "fetchedAt": "2026-12-18T04:58:03.091Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(81 70% 60%)",
@@ -3117,7 +3117,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:11.945Z",
+      "fetchedAt": "2026-12-18T04:58:04.348Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(245 70% 60%)",
@@ -3183,7 +3183,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:12.588Z",
+      "fetchedAt": "2026-12-18T04:58:04.948Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(162 70% 60%)",
@@ -3251,7 +3251,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:13.180Z",
+      "fetchedAt": "2026-12-18T04:58:05.553Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(235 70% 60%)",
@@ -3318,7 +3318,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:13.767Z",
+      "fetchedAt": "2026-12-18T04:58:06.127Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(168 70% 60%)",
@@ -3385,7 +3385,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:14.348Z",
+      "fetchedAt": "2026-12-18T04:58:06.690Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(178 70% 60%)",
@@ -3452,7 +3452,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:15.509Z",
+      "fetchedAt": "2026-12-18T04:58:07.586Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(46 70% 60%)",
@@ -3519,7 +3519,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:16.114Z",
+      "fetchedAt": "2026-12-18T04:58:08.190Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(177 70% 60%)",
@@ -3586,7 +3586,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:16.833Z",
+      "fetchedAt": "2026-12-18T04:58:08.825Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(254 70% 60%)",
@@ -3652,7 +3652,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:17.812Z",
+      "fetchedAt": "2026-12-18T04:58:09.735Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(87 70% 60%)",
@@ -3718,7 +3718,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:18.753Z",
+      "fetchedAt": "2026-12-18T04:58:10.657Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(4 70% 60%)",
@@ -3786,7 +3786,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:19.411Z",
+      "fetchedAt": "2026-12-18T04:58:11.222Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(21 70% 60%)",
@@ -3853,7 +3853,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:20.766Z",
+      "fetchedAt": "2026-12-18T04:58:12.620Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(252 70% 60%)",
@@ -3919,7 +3919,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:21.747Z",
+      "fetchedAt": "2026-12-18T04:58:13.508Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(44 70% 60%)",
@@ -3985,7 +3985,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:22.338Z",
+      "fetchedAt": "2026-12-18T04:58:14.065Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(23 70% 60%)",
@@ -4052,7 +4052,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:23.299Z",
+      "fetchedAt": "2026-12-18T04:58:14.982Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(72 70% 60%)",
@@ -4119,7 +4119,7 @@ window.__REPORT_DATA__ = {
       "comparison": "全体比較",
       "comparisonNote": "",
       "referenceUrl": "",
-      "fetchedAt": "2026-12-17T05:35:23.896Z",
+      "fetchedAt": "2026-12-18T04:58:15.565Z",
       "dataStatus": "fresh",
       "accent": {
         "colorA": "hsl(45 70% 60%)",
